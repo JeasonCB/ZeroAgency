@@ -5,243 +5,123 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>CV — Jeason Campos · Frontend Developer (EdTeam)</title>
 <style>
-  :root {
-    --ink: #111418;
-    --muted: #4b5563;
-    --line: #e5e7eb;
-    --accent: #1d4ed8;
-    --bg: #ffffff;
-    --code-bg: #f3f4f6;
-    --code-ink: #1f2937;
+  :root{
+    --ink:#111418;--muted:#4b5563;--line:#e5e7eb;
+    --accent:#1d4ed8;--bg:#fff;--code-bg:#f3f4f6;--code-ink:#1f2937;
   }
-  * { box-sizing: border-box; }
-  html, body { background: #f6f7f9; }
-  body {
-    margin: 0;
-    font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-    color: var(--ink);
-    line-height: 1.45;
-    font-size: 11.25pt;
+  *{box-sizing:border-box}
+  html,body{background:#f6f7f9}
+  body{margin:0;font-family:"Inter","Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);line-height:1.32;font-size:9.6pt}
+  .page{background:var(--bg);width:210mm;min-height:297mm;margin:14px auto;padding:11mm 12mm;box-shadow:0 6px 24px rgba(15,23,42,.08)}
+  header.cv-header{border-bottom:1.5px solid var(--ink);padding-bottom:6px;margin-bottom:8px}
+  h1{font-size:17pt;margin:0 0 2px;letter-spacing:-.01em}
+  .subtitle{color:var(--muted);font-size:9.5pt;margin:0 0 4px}
+  .contact{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:8.6pt;color:var(--muted)}
+  .contact a{color:var(--accent);text-decoration:none}
+  h2{font-size:9pt;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:9px 0 3px;padding-bottom:2px;border-bottom:1px solid var(--line)}
+  h3{font-size:10pt;margin:5px 0 1px}
+  .role-meta{color:var(--muted);font-size:8.6pt;margin:0 0 1px}
+  .stack{display:flex;flex-wrap:wrap;gap:3px;margin:1px 0 3px}
+  .chip{background:var(--code-bg);color:var(--code-ink);padding:0 6px;border-radius:999px;font-size:7.8pt;font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;border:1px solid var(--line);white-space:nowrap;line-height:1.5}
+  ul{margin:2px 0 4px;padding-left:16px}
+  li{margin:1.5px 0}
+  p.summary{margin:0;text-align:justify}
+  code,.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-size:8.6pt;background:var(--code-bg);color:var(--code-ink);padding:0 3px;border-radius:3px}
+  strong{color:var(--ink)}
+  .skill-row{margin:1.5px 0}
+  .skill-row b{color:var(--accent)}
+  .row-tight{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-top:5px}
+  .row-tight h3{margin:0}
+  @media print{
+    html,body{background:#fff}
+    .page{box-shadow:none;margin:0;width:auto;min-height:auto;padding:9mm 11mm}
+    a{color:inherit;text-decoration:none}
+    h2,h3{break-after:avoid}
+    li,p{orphans:3;widows:3}
   }
-  .page {
-    background: var(--bg);
-    width: 210mm;
-    min-height: 297mm;
-    margin: 16px auto;
-    padding: 18mm 16mm;
-    box-shadow: 0 6px 24px rgba(15,23,42,.08);
-  }
-  header.cv-header {
-    border-bottom: 2px solid var(--ink);
-    padding-bottom: 10px;
-    margin-bottom: 16px;
-  }
-  h1 {
-    font-size: 22pt;
-    margin: 0 0 4px;
-    letter-spacing: -.01em;
-  }
-  .subtitle {
-    color: var(--muted);
-    font-size: 10.5pt;
-    margin: 0 0 6px;
-  }
-  .contact {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 14px;
-    font-size: 10pt;
-    color: var(--muted);
-  }
-  .contact a { color: var(--accent); text-decoration: none; }
-  h2 {
-    font-size: 11pt;
-    text-transform: uppercase;
-    letter-spacing: .12em;
-    color: var(--accent);
-    margin: 18px 0 6px;
-    padding-bottom: 4px;
-    border-bottom: 1px solid var(--line);
-  }
-  h3 {
-    font-size: 11.5pt;
-    margin: 10px 0 2px;
-  }
-  .role-meta {
-    color: var(--muted);
-    font-size: 9.75pt;
-    margin: 0 0 4px;
-  }
-  .stack {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px;
-    margin: 2px 0 8px;
-  }
-  .chip {
-    background: var(--code-bg);
-    color: var(--code-ink);
-    padding: 1px 7px;
-    border-radius: 999px;
-    font-size: 8.75pt;
-    font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, monospace;
-    border: 1px solid var(--line);
-    white-space: nowrap;
-  }
-  ul {
-    margin: 4px 0 8px;
-    padding-left: 18px;
-  }
-  li { margin: 3px 0; }
-  p.summary {
-    margin: 0 0 4px;
-    text-align: justify;
-  }
-  code, .mono {
-    font-family: ui-monospace, "SFMono-Regular", "JetBrains Mono", Consolas, monospace;
-    font-size: 9.5pt;
-    background: var(--code-bg);
-    color: var(--code-ink);
-    padding: 0 4px;
-    border-radius: 4px;
-  }
-  strong { color: var(--ink); }
-  .skill-row { margin: 4px 0; }
-  .skill-row b { color: var(--accent); }
-  .two-col { display: grid; grid-template-columns: 1fr; gap: 0; }
-
-  @media print {
-    html, body { background: white; }
-    .page { box-shadow: none; margin: 0; width: auto; min-height: auto; padding: 14mm 14mm; }
-    a { color: inherit; text-decoration: none; }
-    h2 { break-after: avoid; }
-    h3 { break-after: avoid; }
-    li, p { orphans: 3; widows: 3; }
-  }
-  @page { size: A4; margin: 12mm; }
+  @page{size:A4;margin:8mm}
 </style>
 </head>
 <body>
 <div class="page">
-
   <header class="cv-header">
     <h1>Jeason Steven Campos Briceño</h1>
     <p class="subtitle">Frontend Developer · React · Next.js · React Native · Three.js · IA Generativa</p>
     <div class="contact">
-      <span>Caracas, Venezuela — Modalidad 100% remota</span>
-      <span>[Tu Correo Electrónico Profesional]</span>
-      <span>+58 [Tu Número de Teléfono]</span>
+      <span>Caracas, Venezuela — 100% remoto</span>
+      <span>[Tu Correo Electrónico]</span>
+      <span>+58 [Tu Teléfono]</span>
       <a href="https://github.com/JeasonCB">github.com/JeasonCB</a>
-      <a href="https://linkedin.com/in/[TuUsuario]">linkedin.com/in/[TuUsuario]</a>
+      <a href="#">linkedin.com/in/[TuUsuario]</a>
     </div>
   </header>
 
   <section>
     <h2>Resumen Profesional</h2>
     <p class="summary">
-      Programador Frontend orientado a rendimiento con especialización determinista en el ecosistema
-      <strong>React 19, Next.js 16 y Tailwind CSS 4</strong>. Experiencia demostrable en la integración de
-      plataformas <strong>Cloud</strong> (Computación en la nube) y modelos de
-      <strong>Inteligencia Artificial</strong> (LLMs — Grandes Modelos de Lenguaje) para optimizar interacciones
-      asíncronas de usuario. Capacidad multiplataforma comprobada en <strong>Web</strong> (Next.js / Astro) y
-      <strong>Móvil nativo</strong> (React Native + Expo SDK 55). Enfocado en la reducción del
-      <em>Time to Interactive</em> (TTI — métrica que mide el tiempo en milisegundos hasta que una página es
-      completamente interactiva) y en la creación de interfaces de alta concurrencia adaptadas a infraestructuras
-      web escalables y plataformas <strong>EdTech</strong> (Tecnología Educativa).
+      Programador Frontend orientado a rendimiento, especializado en <strong>React 19, Next.js 16 y Tailwind CSS 4</strong>.
+      Integro <strong>Cloud</strong> (Supabase, Vercel) e <strong>IA generativa</strong> (Gemini, LangChain, Gemma <em>on-device</em>) sobre interfaces de alta concurrencia.
+      Multiplataforma comprobada <strong>Web + Móvil nativo</strong> (Expo SDK 55). Enfocado en reducir <em>TTI/LCP</em>
+      (métricas de tiempo hasta interactivo y de pintado del contenido principal) para plataformas escalables y <strong>EdTech</strong>.
     </p>
   </section>
 
   <section>
-    <h2>Experiencia Profesional y Arquitectura Web</h2>
+    <h2>Experiencia</h2>
 
-    <h3>Ingeniero de Frontend &amp; Rendimiento Gráfico — Plataforma <code>musmart.co</code></h3>
+    <h3>Ingeniero Frontend &amp; Rendimiento Gráfico — <code>musmart.co</code></h3>
     <p class="role-meta">Septiembre 2025 — Presente</p>
     <div class="stack">
-      <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">Three.js</span>
-      <span class="chip">WebGL</span><span class="chip">Framer Motion</span><span class="chip">Supabase SSR</span>
-      <span class="chip">Vitest</span><span class="chip">Expo SDK 55</span><span class="chip">Gemma on-device</span>
+      <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">Three.js/WebGL</span>
+      <span class="chip">Framer Motion</span><span class="chip">Supabase SSR</span><span class="chip">Expo SDK 55</span>
     </div>
     <ul>
-      <li><strong>Arquitecté el motor de renderizado</strong> integrando el núcleo de <strong>Three.js</strong> dentro del ecosistema <strong>Next.js 16 (App Router)</strong>, reemplazando la manipulación secuencial del DOM (Document Object Model — estructura lógica de un documento HTML) por un <em>pipeline</em> (tubería de procesamiento) de aceleración por hardware basado en <strong>WebGL</strong>.</li>
-      <li><strong>Implementé el patrón Object Pool</strong> (Piscina de objetos — técnica de retención en memoria para evitar el recolector de basura) y el uso estricto de <strong>InstancedMesh</strong>, reduciendo los <em>Draw Calls</em> (Llamadas de instrucción de la CPU a la GPU) de un pico teórico de <strong>1,200</strong> a un límite sostenido <strong>inferior a 85 llamadas por fotograma</strong>. Paralelizó el cálculo de vértices en más de <strong>1,024 núcleos lógicos</strong>, asegurando <strong>60 FPS</strong> sin degradación térmica del dispositivo cliente.</li>
-      <li><strong>Aislé la ingesta de datos asíncronos</strong> con <strong>Web Workers</strong> (hilos en segundo plano), reduciendo el <em>Total Blocking Time</em> (TBT — tiempo total de bloqueo del hilo principal) en un <strong>51.8%</strong>, erradicando la colisión entre el paradigma imperativo de Three.js y el ciclo de vida declarativo de React.</li>
-      <li>Diseñé <strong>i18n</strong> con <code>next-intl</code> y máquinas de estados <em>Hero → Form</em>, sostenido por suite <strong>Vitest + Testing Library + happy-dom</strong> con cero regresión en componentes críticos.</li>
-      <li>Implementé exportadores documentales (<code>@react-pdf/renderer</code>, <code>jsPDF</code>, <code>exceljs</code>) y dashboards con <strong>Recharts</strong>, integrando Supabase SSR y firmas presignadas de <strong>AWS S3</strong>.</li>
-      <li><strong>Extendí la plataforma a app nativa multiplataforma</strong> (iOS, Android, Web) con <strong>React Native 0.83 + Expo SDK 55 + expo-router v6</strong>, embebiendo <strong>Gemma on-device</strong> vía <code>react-native-litert-lm</code> y reconocimiento de voz nativo.</li>
+      <li><strong>Three.js + InstancedMesh + Object Pool</strong>: <em>Draw Calls</em> (instrucciones CPU→GPU) reducidos de <strong>1,200 a &lt;85/frame</strong>, sosteniendo <strong>60 FPS</strong> sin degradación térmica del cliente.</li>
+      <li><strong>Web Workers</strong> (hilos en segundo plano): <strong>–51.8% TBT</strong> al desacoplar el paradigma imperativo de Three.js del ciclo declarativo de React.</li>
+      <li><em>i18n</em> con <code>next-intl</code>, suite <strong>Vitest + Testing Library</strong>, exportadores <strong>PDF/Excel</strong> (<code>@react-pdf/renderer</code>, <code>jsPDF</code>, <code>exceljs</code>) y dashboards <strong>Recharts</strong>.</li>
+      <li>Extensíon a <strong>app nativa iOS/Android/Web</strong> (RN 0.83 + expo-router v6) con <strong>Gemma on-device</strong> vía <code>react-native-litert-lm</code>.</li>
     </ul>
 
-    <h3>Desarrollador Frontend Cinemático — Plataforma <code>Bodabar</code></h3>
+    <h3>Frontend Cinemático — <code>Bodabar</code></h3>
     <p class="role-meta">Mayo 2025 — Agosto 2025</p>
-    <div class="stack">
-      <span class="chip">HTML5</span><span class="chip">CSS3 avanzado</span><span class="chip">Intersection Observer</span><span class="chip">requestAnimationFrame</span>
-    </div>
+    <div class="stack"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Intersection Observer</span><span class="chip">requestAnimationFrame</span></div>
     <ul>
-      <li><strong>Diseñé la arquitectura de interfaz cinemática</strong> de alta resolución, implementando <strong>Intersection Observer API</strong> para carga diferida (<em>lazy loading</em>) de activos multimedia pesados.</li>
-      <li><strong>Reduje el Largest Contentful Paint (LCP)</strong> a <strong>1.2 segundos</strong> mediante aceleración por hardware (<code>transform: translate3d</code>) y sincronización de animaciones atadas al scroll vía <code>requestAnimationFrame</code>, <strong>erradicando el Layout Thrashing</strong> (recálculo costoso de la geometría por el navegador).</li>
-      <li>Entregué un <em>single-file</em> HTML/CSS sin frameworks que cubre tipografía, layout responsivo y animaciones complejas en <strong>menos de 53 KB</strong>.</li>
+      <li><strong>LCP a 1.2 s</strong> vía <code>translate3d</code> + <code>requestAnimationFrame</code>, <strong>erradicando Layout Thrashing</strong> (recálculo costoso de geometría por el navegador).</li>
+      <li><em>Single-file</em> sin frameworks <strong>&lt;53&nbsp;KB</strong> con tipografía, layout responsivo y animaciones complejas.</li>
     </ul>
 
-    <h3>Desarrollador Frontend &amp; Integrador IA — <code>zeroAgency</code></h3>
+    <h3>Frontend &amp; Integrador IA — <code>zeroAgency</code></h3>
     <p class="role-meta">Diciembre 2025 — Presente</p>
-    <div class="stack">
-      <span class="chip">Astro 5</span><span class="chip">React 19</span><span class="chip">Tailwind 4</span><span class="chip">Supabase</span><span class="chip">Gemini API</span><span class="chip">LangChain</span>
-    </div>
+    <div class="stack"><span class="chip">Astro 5</span><span class="chip">React 19</span><span class="chip">Tailwind 4</span><span class="chip">Supabase</span><span class="chip">Gemini API</span><span class="chip">LangChain</span></div>
     <ul>
-      <li>Desarrollé <strong>arquitecturas UI escalables</strong> con <strong>React 19 / Astro 5.9</strong> (ES2024+), reduciendo el <em>First Contentful Paint</em> (FCP — tiempo en milisegundos hasta el primer elemento visual) en un <strong>30%</strong> mediante <em>code-splitting</em> e <em>island architecture</em>.</li>
-      <li>Integré flujos de <strong>IA generativa</strong> con <strong>Gemini API</strong> (<code>@google/genai</code>) a través de <strong>LangChain</strong>, automatizando consultas asíncronas y optimizando la retención de sesión en un <strong>40%</strong>.</li>
-      <li>Gestioné <strong>BaaS</strong> con <strong>Supabase</strong> (Auth + PostgreSQL + RLS + SSR), asegurando autenticación criptográfica con JWT y reduciendo la latencia de consultas relacionales en <strong>200&nbsp;ms</strong>.</li>
-      <li>Despliegue continuo en <strong>Vercel</strong> con <code>@vercel/analytics</code> para monitoreo de Core Web Vitals en producción.</li>
+      <li><em>Code-splitting</em> + <em>island architecture</em>: <strong>–30% FCP</strong> (First Contentful Paint).</li>
+      <li><strong>Gemini API</strong> (<code>@google/genai</code>) vía <strong>LangChain</strong>: <strong>+40%</strong> retención de sesión.</li>
+      <li><strong>Supabase BaaS</strong> (Auth + RLS + SSR + JWT): <strong>–200&nbsp;ms</strong> en consultas relacionales.</li>
     </ul>
   </section>
 
   <section>
-    <h2>Proyectos Adicionales Destacados</h2>
-
-    <h3><code>Bella Macchina ERP</code> — Frontend corporativo multi-departamento</h3>
-    <div class="stack">
-      <span class="chip">Next.js 16</span><span class="chip">React 19</span><span class="chip">Tailwind 4</span><span class="chip">SWR</span><span class="chip">Socket.io</span><span class="chip">Zustand</span><span class="chip">React Hook Form + Zod</span><span class="chip">MSW</span>
-    </div>
+    <h2>Proyectos Destacados</h2>
     <ul>
-      <li>Construí <strong>8 módulos departamentales</strong> aislados (Sales, Cashier, Finance, Delivery, Warehouse, Purchases, Admin, Auth) con <strong>sincronización en tiempo real</strong> vía <strong>SWR + Socket.io</strong>.</li>
-      <li><strong>Sistema multi-divisa</strong> (BCV / BCV EUR / Binance) configurable desde <code>super-admin</code> con persistencia en <code>localStorage</code> y modo demo <strong>white-label</strong>.</li>
-      <li><strong>RBAC</strong> sobre Supabase Auth con interceptor Axios global de JWT y <em>mocking</em> de red mediante <strong>MSW</strong> para entornos de prueba aislados.</li>
-    </ul>
-
-    <h3><code>Bots Cambiarios</code> — E-commerce con pagos en criptomoneda Dash</h3>
-    <div class="stack">
-      <span class="chip">Next.js 15</span><span class="chip">Turbopack</span><span class="chip">Supabase RLS</span><span class="chip">React Email + Resend</span><span class="chip">Dash Blockchain</span><span class="chip">Vercel Edge</span>
-    </div>
-    <ul>
-      <li>Flujo <em>end-to-end</em> de checkout con <strong>pago en Dash</strong>, <strong>dirección HD única por compra</strong>, <strong>3 confirmaciones</strong> mínimas y validación de monto exacto (±0.1%).</li>
-      <li><strong>Encriptación AES-256-GCM</strong> sobre API keys, <strong>geo-restricción</strong> (VE / CO), <em>rate limiting</em> (5 req/15&nbsp;min) y <strong>emails transaccionales</strong> con React Email + Resend.</li>
-      <li><strong>Vercel Edge Functions + Cron</strong> para entrega automatizada diferida 24&nbsp;h post-pago, con dashboards de auditoría y <em>security alerts</em>.</li>
-    </ul>
-
-    <h3><code>Scrapper USD-USDT</code> — Microservicio de apoyo a Frontend</h3>
-    <div class="stack"><span class="chip">Go</span><span class="chip">Docker</span></div>
-    <ul>
-      <li>Microservicio dockerizado de scraping de tasas <strong>USD/USDT</strong> consumido por mis frontends financieros (ERP y E-commerce) para mostrar precios en tiempo real con baja latencia y <em>failover</em> multi-fuente.</li>
+      <li><strong>Bella Macchina ERP</strong> — Next.js 16 + SWR + Socket.io + Zustand: 8 módulos en tiempo real, <strong>RBAC</strong> y <strong>multi-divisa</strong> <em>white-label</em>.</li>
+      <li><strong>Bots Cambiarios</strong> — Next.js 15 + Supabase RLS + Dash Blockchain: checkout cripto <em>end-to-end</em>, <strong>AES-256-GCM</strong>, geo-restricción y <em>cron</em> en <strong>Vercel Edge</strong>.</li>
+      <li><strong>Scrapper USD-USDT</strong> — Go + Docker: microservicio de tasas para frontends financieros con baja latencia.</li>
     </ul>
   </section>
 
   <section>
     <h2>Educación</h2>
-    <h3>Estudiante de Organización y Sistemas — Instituto Universitario de Administración y Gerencia (IUDAG)</h3>
-    <p class="role-meta">Abril 2026 (Proyectos de grado en ejecución)</p>
-    <ul>
-      <li>Especialización académica en <strong>procesamiento automatizado de datos con Python</strong>, ergonomía algorítmica de interfaces humanas e indicadores de gestión lógica, desarrollando competencias analíticas transferibles a la ingeniería de software estructural.</li>
-    </ul>
+    <p style="margin:0"><strong>Estudiante de Organización y Sistemas — IUDAG</strong> · <span class="role-meta" style="display:inline">Abril 2026 (proyectos de grado en ejecución)</span>. Procesamiento automatizado de datos con Python e indicadores de gestión lógica.</p>
   </section>
 
   <section>
     <h2>Habilidades Técnicas</h2>
-    <div class="skill-row"><b>Core Frontend &amp; Gráficos:</b> React 19, Next.js 16 (App Router, RSC, SSR/SSG), React Native 0.83, Expo SDK 55 (expo-router v6), Astro 5, Tailwind CSS 4, TypeScript 5, JavaScript (ES2024+), WebGL, <strong>Three.js crudo, InstancedMesh</strong>, Framer Motion, Radix UI / shadcn-style, DaisyUI.</div>
-    <div class="skill-row"><b>Optimización de Navegador:</b> Web Workers, Intersection Observer API, CSS Hardware Acceleration, Memory Pooling, <em>code-splitting</em>, <em>lazy loading</em>, <code>requestAnimationFrame</code>, Turbopack.</div>
-    <div class="skill-row"><b>Estado, Datos &amp; Formularios:</b> TanStack React Query, SWR, Zustand, React Hook Form + Zod, Socket.io-client, Axios, JWT (<code>jwt-decode</code>).</div>
-    <div class="skill-row"><b>Testing &amp; QA:</b> Vitest, Testing Library, MSW, happy-dom, Vitest-Cucumber (BDD).</div>
-    <div class="skill-row"><b>Infraestructura &amp; Backend:</b> Supabase (Auth + RLS + SSR), Node.js, NestJS, PostgreSQL + Prisma, Google Cloud, <strong>Vercel (Edge Functions, Cron)</strong>, Render, Docker, EAS Build.</div>
-    <div class="skill-row"><b>Inteligencia Artificial:</b> Gemini API (<code>@google/genai</code>), LangChain, Google AI Studio, <strong>Gemma on-device</strong> (<code>react-native-litert-lm</code>).</div>
-    <div class="skill-row"><b>i18n &amp; Documentos:</b> <code>next-intl</code>, <code>@react-pdf/renderer</code>, <code>jsPDF</code>, <code>exceljs</code>, Recharts, <code>country-flag-icons</code>, <code>libphonenumber-js</code>.</div>
+    <div class="skill-row"><b>Frontend &amp; Gráficos:</b> React 19, Next.js 16 (App Router/RSC/SSR), React Native + Expo SDK 55, Astro 5, Tailwind 4, TypeScript 5, WebGL, <strong>Three.js (InstancedMesh)</strong>, Framer Motion, Radix UI.</div>
+    <div class="skill-row"><b>Performance:</b> Web Workers, Intersection Observer, <em>Memory Pooling</em>, <em>code-splitting</em>, <code>requestAnimationFrame</code>, Turbopack, <em>hardware-accelerated CSS</em>.</div>
+    <div class="skill-row"><b>Estado / Datos:</b> TanStack Query, SWR, Zustand, React Hook Form + Zod, Socket.io-client, Axios + JWT.</div>
+    <div class="skill-row"><b>Testing:</b> Vitest, Testing Library, MSW, happy-dom, Vitest-Cucumber (BDD).</div>
+    <div class="skill-row"><b>Cloud / Backend:</b> Supabase, Vercel (Edge + Cron), Render, Docker, NestJS, PostgreSQL + Prisma, AWS S3, EAS Build.</div>
+    <div class="skill-row"><b>IA:</b> Gemini API (<code>@google/genai</code>), LangChain, Google AI Studio, <strong>Gemma on-device</strong> (<code>react-native-litert-lm</code>).</div>
   </section>
 
 </div>
